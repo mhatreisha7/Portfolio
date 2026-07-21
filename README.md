@@ -5,7 +5,7 @@ Personal portfolio website showcasing my projects, skills, and experience as a J
 🌐 Live: https://portfolio-sx18.onrender.com/
 
 ## Built With
-- HTML5, CSS3, Vanilla JavaScript
+- HTML5, CSS, JavaScript
 - Responsive design with dark/light mode
 
 ## Sections
