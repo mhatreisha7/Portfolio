@@ -1,9 +1,6 @@
 # Isha Mhatre — Portfolio
 
 Personal portfolio website showcasing my projects, skills, and experience as a Java Full Stack Developer.
-
-🌐 Live: https://portfolio-sx18.onrender.com/
-
 ## Built With
 - HTML5, CSS, JavaScript
 - Responsive design with dark/light mode
